@@ -8,6 +8,8 @@ from .subscriptions import subscriptions_bp
 from .gmp import gmp_bp
 from .automation import automation_bp
 from .notifications import notifications_bp
+from .predictions import predictions_bp
+from .reports import reports_bp
 
 api_bp = Blueprint("api", __name__)
 api_bp.register_blueprint(health_bp, url_prefix="/health")
@@ -19,3 +21,5 @@ api_bp.register_blueprint(subscriptions_bp, url_prefix="/subscriptions")
 api_bp.register_blueprint(gmp_bp, url_prefix="/gmp")
 api_bp.register_blueprint(automation_bp, url_prefix="/automation")
 api_bp.register_blueprint(notifications_bp, url_prefix="/notifications")
+api_bp.register_blueprint(predictions_bp, url_prefix="/predictions")
+api_bp.register_blueprint(reports_bp, url_prefix="/reports")
