@@ -42,7 +42,7 @@ const navRoutes = [
 ]
 
 const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHistory(import.meta.env.BASE_URL),
   routes: navRoutes.map((r) => ({
     path: r.path,
     name: r.name,
