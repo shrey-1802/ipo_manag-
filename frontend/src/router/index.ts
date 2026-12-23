@@ -1,28 +1,36 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import DashboardView from '@/views/DashboardView.vue'
+import IpoExplorerView from '@/views/IpoExplorerView.vue'
+import IpoCalendarView from '@/views/IpoCalendarView.vue'
+import AddIpoView from '@/views/AddIpoView.vue'
+import WatchlistView from '@/views/WatchlistView.vue'
+import UsersView from '@/views/UsersView.vue'
+import AuditLogsView from '@/views/AuditLogsView.vue'
+import FinancialAnalysisView from '@/views/FinancialAnalysisView.vue'
+import ValuationEngineView from '@/views/ValuationEngineView.vue'
 import PlaceholderView from '@/views/PlaceholderView.vue'
 
 const navRoutes = [
   { path: '/', name: 'dashboard', title: 'Dashboard', component: DashboardView },
-  { path: '/explorer', name: 'explorer', title: 'IPO Explorer', component: PlaceholderView },
-  { path: '/calendar', name: 'calendar', title: 'IPO Calendar', component: PlaceholderView },
-  { path: '/add-ipo', name: 'add-ipo', title: 'Add IPO', component: PlaceholderView },
+  { path: '/explorer', name: 'explorer', title: 'IPO Explorer', component: IpoExplorerView },
+  { path: '/calendar', name: 'calendar', title: 'IPO Calendar', component: IpoCalendarView },
+  { path: '/add-ipo', name: 'add-ipo', title: 'Add IPO', component: AddIpoView },
   { path: '/research', name: 'research', title: 'Company Research', component: PlaceholderView },
-  { path: '/financials', name: 'financials', title: 'Financial Analysis', component: PlaceholderView },
-  { path: '/valuation', name: 'valuation', title: 'Valuation Engine', component: PlaceholderView },
+  { path: '/financials', name: 'financials', title: 'Financial Analysis', component: FinancialAnalysisView },
+  { path: '/valuation', name: 'valuation', title: 'Valuation Engine', component: ValuationEngineView },
   { path: '/gmp', name: 'gmp', title: 'GMP Intelligence', component: PlaceholderView },
   { path: '/prediction', name: 'prediction', title: 'Listing Prediction', component: PlaceholderView },
   { path: '/subscription', name: 'subscription', title: 'Subscription Tracker', component: PlaceholderView },
   { path: '/historical', name: 'historical', title: 'Historical IPOs', component: PlaceholderView },
   { path: '/backtesting', name: 'backtesting', title: 'Backtesting', component: PlaceholderView },
   { path: '/reports', name: 'reports', title: 'Research Reports', component: PlaceholderView },
-  { path: '/watchlist', name: 'watchlist', title: 'Watchlist', component: PlaceholderView },
+  { path: '/watchlist', name: 'watchlist', title: 'Watchlist', component: WatchlistView },
   { path: '/notifications', name: 'notifications', title: 'Notifications', component: PlaceholderView },
   { path: '/monitoring', name: 'monitoring', title: 'Model Monitoring', component: PlaceholderView },
   { path: '/automation', name: 'automation', title: 'Automation Control Centre', component: PlaceholderView },
-  { path: '/users', name: 'users', title: 'User Management', component: PlaceholderView },
+  { path: '/users', name: 'users', title: 'User Management', component: UsersView },
   { path: '/settings', name: 'settings', title: 'Admin Settings', component: PlaceholderView },
-  { path: '/audit-logs', name: 'audit-logs', title: 'Audit Logs', component: PlaceholderView },
+  { path: '/audit-logs', name: 'audit-logs', title: 'Audit Logs', component: AuditLogsView },
 ]
 
 const router = createRouter({
